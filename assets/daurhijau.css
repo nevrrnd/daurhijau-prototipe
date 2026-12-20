@@ -22,6 +22,231 @@
   }
 }
 
+/* =========================================================
+   Responsive App Shells (Mobile-first -> Tablet -> Desktop)
+   ========================================================= */
+
+/* 1. Main app shell (pages with header + main + bottom nav) */
+.dh-app-shell {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: #FFFFFF;
+}
+
+@media (min-width: 768px) {
+  .dh-app-shell > main {
+    padding-left: 24px;
+    padding-right: 24px;
+    padding-top: 24px;
+    padding-bottom: 32px;
+  }
+
+  .dh-app-shell > header {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+}
+
+@media (min-width: 1024px) {
+  body.dh-desktop-bg {
+    background-color: #F6FBF3;
+  }
+
+  .dh-app-shell {
+    display: grid;
+    grid-template-columns: 248px minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    background-color: #F6FBF3;
+    min-height: 100vh;
+  }
+
+  .dh-app-shell > header {
+    grid-column: 2;
+    grid-row: 1;
+    padding-left: 32px;
+    padding-right: 32px;
+    background-color: #FFFFFF;
+  }
+
+  .dh-app-shell > main {
+    grid-column: 2;
+    grid-row: 2;
+    width: 100%;
+    max-width: 1120px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 28px 32px 48px;
+  }
+
+  /* Transform bottom 5-tab bar into sticky left sidebar on desktop */
+  .dh-app-shell > nav {
+    grid-column: 1;
+    grid-row: 1 / -1;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    display: flex !important;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: stretch;
+    gap: 6px;
+    padding: 24px 14px;
+    border-top: 0;
+    border-right: 1px solid #BECABD;
+    background-color: #FFFFFF;
+    z-index: 30;
+  }
+
+  .dh-app-shell > nav::before {
+    content: "DaurHijau";
+    display: block;
+    font-family: "Alata", sans-serif;
+    font-size: 20px;
+    line-height: 26px;
+    color: #006030;
+    padding: 6px 12px 18px;
+    margin-bottom: 6px;
+    border-bottom: 1px solid #E5EAE2;
+  }
+
+  .dh-app-shell > nav > a {
+    flex-direction: row !important;
+    justify-content: flex-start !important;
+    align-items: center;
+    gap: 12px !important;
+    padding: 11px 14px !important;
+    border-radius: 12px;
+    font-size: 14px;
+    transition: background-color 120ms ease-out, color 120ms ease-out;
+  }
+
+  .dh-app-shell > nav > a:hover {
+    background-color: #F6FBF3;
+  }
+
+  .dh-app-shell > nav > a[aria-current="page"] {
+    background-color: #C7ECCB;
+    color: #006030;
+  }
+
+  .dh-app-shell > nav > a span:last-child {
+    font-size: 14px !important;
+    line-height: 20px !important;
+  }
+
+  .dh-app-shell > footer {
+    grid-column: 2;
+  }
+}
+
+/* 2. Subpage contextual shell (pages without bottom nav) */
+.dh-sub-shell {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: #FFFFFF;
+}
+
+@media (min-width: 768px) {
+  body.dh-desktop-bg {
+    background-color: #F6FBF3;
+  }
+
+  .dh-sub-shell {
+    max-width: 960px;
+    min-height: auto;
+    margin: 28px auto;
+    border: 1px solid #BECABD;
+    border-radius: 16px;
+    overflow: clip;
+    box-shadow: 0 2px 12px rgba(24, 29, 24, 0.04);
+  }
+
+  .dh-sub-shell > header {
+    padding-left: 28px;
+    padding-right: 28px;
+  }
+
+  .dh-sub-shell > main {
+    padding: 28px;
+  }
+
+  .dh-sub-shell > footer {
+    padding-left: 28px;
+    padding-right: 28px;
+  }
+}
+
+/* 3. Auth shell (centered card on tablet/desktop) */
+.dh-auth-body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.dh-auth-shell {
+  min-height: 100vh;
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  background-color: #FFFFFF;
+}
+
+@media (min-width: 768px) {
+  .dh-auth-body {
+    background-color: #F6FBF3;
+    padding: 32px 16px;
+  }
+
+  .dh-auth-shell {
+    min-height: auto;
+    border: 1px solid #BECABD;
+    border-radius: 16px;
+    padding: 32px !important;
+    box-shadow: 0 4px 20px rgba(24, 29, 24, 0.05);
+  }
+
+  .dh-auth-shell.dh-auth-wide {
+    max-width: 560px;
+  }
+}
+
+/* Responsive grid helpers for card lists inside app pages */
+@media (min-width: 768px) {
+  .dh-grid-2 {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .dh-grid-2.hidden {
+    display: none !important;
+  }
+}
+
+@media (min-width: 1024px) {
+  .dh-split-lg {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 24px;
+    align-items: start;
+  }
+
+  .dh-split-lg-wide-left {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    gap: 24px;
+    align-items: start;
+  }
+}
+
+/* =========================================================
+   Toast & Modal
+   ========================================================= */
 .dh-toast {
   position: fixed;
   left: 50%;
@@ -41,6 +266,12 @@
   text-align: center;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
   transition: opacity 180ms ease-out, transform 180ms ease-out;
+}
+
+@media (min-width: 1024px) {
+  .dh-toast {
+    bottom: 28px;
+  }
 }
 
 .dh-toast.is-visible {

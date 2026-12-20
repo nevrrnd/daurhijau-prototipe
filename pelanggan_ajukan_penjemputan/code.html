@@ -14,8 +14,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
   <link rel="stylesheet" href="../assets/daurhijau.css">
 </head>
-<body class="bg-light-surface text-light-on-surface font-body antialiased">
-  <div class="min-h-[884px] max-w-md mx-auto bg-light-surface flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+<body class="dh-desktop-bg bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="dh-sub-shell">
 
     <!-- Sticky Contextual Header -->
     <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center gap-gutter-md">
@@ -30,7 +30,7 @@
     </header>
 
     <!-- Main Form Content -->
-    <main class="flex-1 px-page-margin py-gutter-lg pb-gutter-xl flex flex-col gap-gutter-lg">
+    <main class="flex-1 px-page-margin py-gutter-lg pb-gutter-xl flex flex-col gap-gutter-lg md:grid md:grid-cols-2 md:gap-gutter-xl">
 
       <!-- 1. Pilih Jenis Sampah (Multi-select Chips) -->
       <section class="flex flex-col gap-gutter-sm" aria-labelledby="jenis-heading">
@@ -129,9 +129,9 @@
     </main>
 
     <!-- Sticky Bottom Submit Bar -->
-    <footer class="sticky bottom-0 z-20 bg-light-surface border-t border-light-outline-variant px-page-margin py-gutter-md">
+    <footer class="sticky bottom-0 z-20 bg-light-surface border-t border-light-outline-variant px-page-margin py-gutter-md md:flex md:justify-end">
       <!-- COMPONENT: button-with-icon -->
-      <button id="ajukan-submit-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-md bg-light-primary text-light-on-primary font-label hover:bg-light-primary-container active:scale-95 transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+      <button id="ajukan-submit-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full md:w-auto md:min-w-[200px] inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-md bg-light-primary text-light-on-primary font-label hover:bg-light-primary-container active:scale-95 transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
         <span class="material-symbols-outlined text-title-lg" aria-hidden="true">local_shipping</span>
         <span data-design-text-token="label-lg" class="font-label text-label-lg">Ajukan</span>
       </button>
