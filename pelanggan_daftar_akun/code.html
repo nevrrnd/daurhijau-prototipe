@@ -1,0 +1,170 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Akun — Sistem Pengolahan Sampah &amp; Daur Ulang</title>
+  <meta name="description" content="DaurHijau — Sistem Pengolahan Sampah & Daur Ulang Terpadu untuk Pelanggan dan Pengelola.">
+  <meta name="theme-color" content="#006030">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Daftar Akun — Sistem Pengolahan Sampah &amp; Daur Ulang">
+  <meta property="og:description" content="DaurHijau — Sistem Pengolahan Sampah & Daur Ulang Terpadu untuk Pelanggan dan Pengelola.">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="../assets/tailwind-config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/daurhijau.css">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-light-surface flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Main Auth Content -->
+    <main class="flex-1 px-page-margin py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Brand Header -->
+      <header class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="w-10 h-10 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">recycling</span>
+          </span>
+          <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">DaurHijau</span>
+        </div>
+        <h1 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-surface">Daftar Akun Pelanggan</h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+          Mulai pilah dan jadwalkan penjemputan sampah daur ulang dari lokasi Anda.
+        </p>
+      </header>
+
+      <!-- Pilih Jenis Pelanggan (4 Selectable Cards) -->
+      <section class="flex flex-col gap-gutter-md" aria-labelledby="jenis-pelanggan-heading">
+        <h2 id="jenis-pelanggan-heading" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Pilih Jenis Pelanggan</h2>
+
+        <div class="grid grid-cols-2 gap-gutter-sm" role="radiogroup" aria-label="Jenis pelanggan">
+          <button type="button" role="radio" aria-checked="true" data-customer-type class="rounded-lg bg-light-surface-container-low border-2 border-light-primary p-gutter-md flex flex-col items-start gap-gutter-xs text-left transition-colors duration-state-change ease-state-change">
+            <span class="w-9 h-9 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">home</span>
+            </span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Rumah Tangga</span>
+          </button>
+
+          <button type="button" role="radio" aria-checked="false" data-customer-type class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col items-start gap-gutter-xs text-left hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span class="w-9 h-9 rounded-md bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">school</span>
+            </span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Sekolah</span>
+          </button>
+
+          <button type="button" role="radio" aria-checked="false" data-customer-type class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col items-start gap-gutter-xs text-left hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span class="w-9 h-9 rounded-md bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">apartment</span>
+            </span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Perkantoran</span>
+          </button>
+
+          <button type="button" role="radio" aria-checked="false" data-customer-type class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col items-start gap-gutter-xs text-left hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span class="w-9 h-9 rounded-md bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">storefront</span>
+            </span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Pelaku Usaha</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Form Data Diri -->
+      <form class="flex flex-col gap-gutter-md" aria-label="Formulir pendaftaran">
+        <!-- Nama -->
+        <!-- COMPONENT: input-field-text -->
+        <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="w-full flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Nama Lengkap</span>
+          <input id="register-name" name="name" type="text" placeholder="Contoh: Sari Wulandari" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-lg py-gutter-md font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+        </label>
+
+        <!-- Email -->
+        <!-- COMPONENT: input-field-icon -->
+        <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="w-full flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Email</span>
+          <div class="relative flex items-center">
+            <span aria-hidden="true" class="material-symbols-outlined text-light-outline absolute left-gutter-md text-title-lg pointer-events-none">mail</span>
+            <input id="register-email" name="email" type="email" inputmode="email" placeholder="sari.wulandari@email.id" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-gutter-lg py-gutter-md font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+          </div>
+        </label>
+
+        <!-- No. HP -->
+        <!-- COMPONENT: input-field-icon -->
+        <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="w-full flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">No. HP / WhatsApp</span>
+          <div class="relative flex items-center">
+            <span aria-hidden="true" class="material-symbols-outlined text-light-outline absolute left-gutter-md text-title-lg pointer-events-none">call</span>
+            <input id="register-phone" name="phone" type="tel" inputmode="numeric" placeholder="0812-3456-7890" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-gutter-lg py-gutter-md font-mono text-mono-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none tabular-nums">
+          </div>
+        </label>
+
+        <!-- Alamat -->
+        <!-- COMPONENT: input-field-text -->
+        <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="w-full flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Alamat Lengkap</span>
+          <input id="register-address" name="address" type="text" placeholder="Jl. Melati No. 14, Purwokerto" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-lg py-gutter-md font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+        </label>
+
+        <!-- Password -->
+        <div class="w-full flex flex-col gap-gutter-xs">
+          <label for="register-password" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Password</label>
+          <div class="relative flex items-center">
+            <span aria-hidden="true" class="material-symbols-outlined text-light-outline absolute left-gutter-md text-title-lg pointer-events-none">lock</span>
+            <input id="register-password" name="password" type="password" autocomplete="new-password" placeholder="Minimal 8 karakter" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-12 py-gutter-md font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+            <button type="button" id="toggle-password" aria-label="Tampilkan password" class="absolute right-gutter-md text-light-outline hover:text-light-on-surface">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">visibility</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Submit Button -->
+        <div class="pt-gutter-sm flex flex-col gap-gutter-md">
+          <!-- COMPONENT: button-primary -->
+          <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-md bg-light-primary text-light-on-primary font-label hover:bg-light-primary-container active:scale-95 transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Daftar</span>
+          </button>
+
+          <p data-design-text-token="body-md" class="font-body text-body-md text-center text-light-on-surface-variant">
+            Sudah punya akun? <a href="../auth_masuk_akun/code.html" class="font-label text-label-lg text-light-primary hover:underline">Masuk di sini</a>
+          </p>
+        </div>
+      </form>
+
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const cards = document.querySelectorAll('[data-customer-type]');
+      cards.forEach((card) => {
+        card.addEventListener('click', () => {
+          cards.forEach((c) => {
+            c.setAttribute('aria-checked', 'false');
+            c.classList.remove('bg-light-surface-container-low', 'border-2', 'border-light-primary');
+            c.classList.add('bg-light-surface-container-lowest', 'border', 'border-light-outline-variant');
+            const badge = c.querySelector('span:first-child');
+            badge.classList.remove('bg-light-primary', 'text-light-on-primary');
+            badge.classList.add('bg-light-secondary-container', 'text-light-on-secondary-container');
+          });
+          card.setAttribute('aria-checked', 'true');
+          card.classList.remove('bg-light-surface-container-lowest', 'border', 'border-light-outline-variant');
+          card.classList.add('bg-light-surface-container-low', 'border-2', 'border-light-primary');
+          const badge = card.querySelector('span:first-child');
+          badge.classList.remove('bg-light-secondary-container', 'text-light-on-secondary-container');
+          badge.classList.add('bg-light-primary', 'text-light-on-primary');
+        });
+      });
+
+      const pwd = document.getElementById('register-password');
+      const toggle = document.getElementById('toggle-password');
+      toggle.addEventListener('click', () => {
+        const isPwd = pwd.type === 'password';
+        pwd.type = isPwd ? 'text' : 'password';
+        toggle.querySelector('span').textContent = isPwd ? 'visibility_off' : 'visibility';
+      });
+    })();
+  </script>
+
+
+  <script src="../assets/daurhijau-app.js" defer></script>
+</body></html>

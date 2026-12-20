@@ -1,0 +1,226 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DaurHijau — Sistem Pengolahan Sampah &amp; Daur Ulang Terpadu</title>
+  <meta name="description" content="DaurHijau — Sistem Pengolahan Sampah & Daur Ulang Terpadu untuk Pelanggan dan Pengelola.">
+  <meta name="theme-color" content="#006030">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="DaurHijau — Sistem Pengolahan Sampah &amp; Daur Ulang Terpadu">
+  <meta property="og:description" content="DaurHijau — Sistem Pengolahan Sampah & Daur Ulang Terpadu untuk Pelanggan dan Pengelola.">
+  <meta property="og:image" content="images/image_1.webp">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="../assets/tailwind-config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/daurhijau.css">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-light-surface">
+
+    <!-- Top Site Navigation -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-lg md:px-gutter-xl py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <a href="#top" class="flex items-center gap-gutter-sm">
+          <span class="w-10 h-10 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">recycling</span>
+          </span>
+          <div>
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">DaurHijau</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navigasi utama" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#alur" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary">Alur Sirkular</a>
+          <a href="#peran" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary">Dua Peran</a>
+          <a href="#dampak" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary">Dampak SDG</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="../auth_masuk_akun/code.html" class="px-gutter-lg py-gutter-sm rounded-md border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+            Masuk
+          </a>
+          <a href="../admin_dasbor_pengelola_desktop/code.html" class="px-gutter-lg py-gutter-sm rounded-md bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+            Buka Panel Admin
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="top" class="flex-1 flex flex-col">
+
+      <!-- Hero Section -->
+      <section class="max-w-6xl mx-auto px-gutter-lg md:px-gutter-xl py-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+          <div class="inline-flex items-center gap-gutter-xs self-start px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">eco</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Selaras SDG 11, 12 &amp; 13 • Ekonomi Sirkular</span>
+          </div>
+
+          <h1 data-design-text-token="display-lg" class="font-headline text-display-lg text-light-on-surface text-balance">
+            Sistem Pengolahan Sampah &amp; Daur Ulang Terpadu
+          </h1>
+
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">
+            Menghubungkan rumah tangga, sekolah, perkantoran, dan pelaku usaha dengan unit pengelola daur ulang melalui penjadwalan jemput, penimbangan transparan, serta pelacakan stok hingga penjualan ke industri.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+            <a href="../pelanggan_beranda/code.html" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-md bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">smartphone</span>
+              <span data-design-text-token="label-lg">Coba Aplikasi Pelanggan</span>
+            </a>
+            <a href="../admin_dasbor_pengelola_desktop/code.html" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">dashboard</span>
+              <span data-design-text-token="label-lg">Dasbor Pengelola</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6">
+          <img src="images/image_1.webp" alt="Ilustrasi ekosistem pengolahan sampah dan daur ulang terpadu DaurHijau" class="w-full h-auto rounded-xl object-cover border border-light-outline-variant">
+        </div>
+      </section>
+
+      <!-- Live Telemetry Impact Strip -->
+      <section id="dampak" class="bg-light-surface-container-low border-y border-light-outline-variant">
+        <div class="max-w-6xl mx-auto px-gutter-lg md:px-gutter-xl py-gutter-xl grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+          <article class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Sampah Terkelola</span>
+            <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary tabular-nums">1.180 kg</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Akumulasi bulan berjalan</span>
+          </article>
+
+          <article class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Tingkat Daur Ulang</span>
+            <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary tabular-nums">90,4%</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Terolah menjadi kompos &amp; bahan baku</span>
+          </article>
+
+          <article class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Pelanggan &amp; Mitra</span>
+            <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">160</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">148 pelanggan &amp; 12 mitra industri</span>
+          </article>
+
+          <article class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Reduksi Emisi CO₂</span>
+            <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-success tabular-nums">532 kg</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Dicegah masuk ke TPA</span>
+          </article>
+        </div>
+      </section>
+
+      <!-- Dual-Role Architecture -->
+      <section id="peran" class="max-w-6xl mx-auto px-gutter-lg md:px-gutter-xl py-section flex flex-col gap-gutter-xl">
+        <header class="flex flex-col gap-gutter-xs max-w-2xl">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Dirancang untuk Dua Peran Utama</h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+            Satu ekosistem data yang menyatukan kemudahan pelaporan bagi masyarakat dan kendali operasional penuh bagi pengelola.
+          </p>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl items-stretch">
+          <article class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center gap-gutter-md">
+                <span class="w-12 h-12 rounded-md bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-headline-md" aria-hidden="true">person</span>
+                </span>
+                <div>
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Aplikasi Pelanggan</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Rumah Tangga, Sekolah, Perkantoran, Usaha</p>
+                </div>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Ajukan penjemputan sekali atau rutin, pantau berat hasil timbang petugas secara transparan, bayar tagihan layanan, dan pelajari panduan pemilahan per jenis sampah.
+              </p>
+            </div>
+            <a href="../pelanggan_beranda/code.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline">
+              <span>Lihat Alur Pelanggan</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <article class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center gap-gutter-md">
+                <span class="w-12 h-12 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-headline-md" aria-hidden="true">admin_panel_settings</span>
+                </span>
+                <div>
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Panel Admin Pengelola</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Operasional, Stok, Pengolahan &amp; Keuangan</p>
+                </div>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Kelola jadwal jemput, catat sampah masuk, lacak status stok (Dipilah, Diolah, Siap Jual), catat produksi kompos, penjualan ke pengepul, biaya operasional, hingga ekspor laporan.
+              </p>
+            </div>
+            <a href="../admin_dasbor_pengelola_desktop/code.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline">
+              <span>Buka Dasbor Admin</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <!-- Circular Pipeline -->
+      <section id="alur" class="bg-light-surface-container-low border-t border-light-outline-variant">
+        <div class="max-w-6xl mx-auto px-gutter-lg md:px-gutter-xl py-section flex flex-col gap-gutter-xl">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Alur Data Ekonomi Sirkular</h2>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-gutter-md">
+            <div class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-light-primary text-headline-md" aria-hidden="true">local_shipping</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Penjemputan</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Permintaan sekali atau jadwal rutin mingguan.</p>
+            </div>
+
+            <div class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-light-primary text-headline-md" aria-hidden="true">scale</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Penimbangan</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Pencatatan berat akurat per jenis oleh petugas.</p>
+            </div>
+
+            <div class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-light-primary text-headline-md" aria-hidden="true">inventory_2</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Pemilahan</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Klasifikasi plastik, kertas, logam, kaca, organik.</p>
+            </div>
+
+            <div class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-light-primary text-headline-md" aria-hidden="true">compost</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Pengolahan</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Produksi kompos organik dan bahan daur ulang.</p>
+            </div>
+
+            <div class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-light-primary text-headline-md" aria-hidden="true">storefront</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Penjualan</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Distribusi ke pengepul &amp; industri daur ulang.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-surface border-t border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-lg md:px-gutter-xl py-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-sm text-center sm:text-left">
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+          DaurHijau — Sistem Pengolahan Sampah dan Daur Ulang • 2026
+        </p>
+        <p data-design-text-token="label-md" class="font-label text-label-md text-light-primary">
+          Mendukung Pengelolaan Sampah Berkelanjutan
+        </p>
+      </div>
+    </footer>
+
+  </div>
+
+
+  <script src="../assets/daurhijau-app.js" defer></script>
+</body></html>

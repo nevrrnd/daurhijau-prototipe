@@ -1,0 +1,180 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Riwayat Penjemputan — Sistem Pengolahan Sampah &amp; Daur Ulang</title>
+  <meta name="description" content="DaurHijau — Sistem Pengolahan Sampah & Daur Ulang Terpadu untuk Pelanggan dan Pengelola.">
+  <meta name="theme-color" content="#006030">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Riwayat Penjemputan — Sistem Pengolahan Sampah &amp; Daur Ulang">
+  <meta property="og:description" content="DaurHijau — Sistem Pengolahan Sampah & Daur Ulang Terpadu untuk Pelanggan dan Pengelola.">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="../assets/tailwind-config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/daurhijau.css">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-light-surface flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Sticky Header (Shell Parity with PelangganHome) -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="w-9 h-9 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">recycling</span>
+        </span>
+        <div>
+          <p data-design-text-token="label-md" class="font-label text-label-md text-light-primary">DaurHijau • Rumah Tangga</p>
+          <h1 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Riwayat Penjemputan</h1>
+        </div>
+      </div>
+
+      <!-- COMPONENT: button-icon -->
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Notifikasi penjemputan" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">notifications</span>
+        <span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-light-primary" aria-hidden="true"></span>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Filter per Bulan -->
+      <section class="flex items-center justify-between gap-gutter-md" aria-label="Filter bulan">
+        <div class="flex items-center gap-gutter-sm">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Periode:</span>
+          <select id="riwayat-periode" name="periode" aria-label="Pilih bulan riwayat" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-xs font-label text-label-lg text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+            <option value="2026-11">November 2026</option>
+            <option value="2026-10">Oktober 2026</option>
+            <option value="2026-09">September 2026</option>
+          </select>
+        </div>
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">5 transaksi</span>
+      </section>
+
+      <!-- List Penjemputan -->
+      <section class="flex flex-col gap-gutter-md" aria-label="Daftar riwayat penjemputan">
+
+        <!-- Item 1: Dijadwalkan -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Jum, 27 Nov 2026 • 08:00 WIB</p>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Plastik &amp; Kertas</h2>
+            </div>
+            <!-- COMPONENT: badge-warning -->
+            <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-warning-container text-on-warning-container shrink-0">
+              <span data-design-text-token="label-md" class="font-label text-label-md">Dijadwalkan</span>
+            </span>
+          </header>
+          <div class="rounded-md bg-light-surface-container-low p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Berat Timbang Petugas</span>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">Perkiraan ~6,5 kg</span>
+          </div>
+        </article>
+
+        <!-- Item 2: Selesai -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Jum, 20 Nov 2026 • 08:15 WIB</p>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Plastik, Kertas &amp; Kaca</h2>
+            </div>
+            <!-- COMPONENT: badge-success -->
+            <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-success-container text-on-success-container shrink-0">
+              <span data-design-text-token="label-md" class="font-label text-label-md">Selesai</span>
+            </span>
+          </header>
+          <div class="rounded-md bg-light-surface-container-low p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Berat Timbang Petugas</span>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">12,4 kg</span>
+          </div>
+        </article>
+
+        <!-- Item 3: Selesai -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Jum, 13 Nov 2026 • 08:10 WIB</p>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Organik &amp; Plastik</h2>
+            </div>
+            <!-- COMPONENT: badge-success -->
+            <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-success-container text-on-success-container shrink-0">
+              <span data-design-text-token="label-md" class="font-label text-label-md">Selesai</span>
+            </span>
+          </header>
+          <div class="rounded-md bg-light-surface-container-low p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Berat Timbang Petugas</span>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">15,8 kg</span>
+          </div>
+        </article>
+
+        <!-- Item 4: Dibatalkan -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Sel, 10 Nov 2026 • 13:00 WIB</p>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Logam &amp; Kaleng</h2>
+            </div>
+            <!-- COMPONENT: badge-error -->
+            <span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" role="status" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-error-container text-light-on-error-container shrink-0">
+              <span data-design-text-token="label-md" class="font-label text-label-md">Dibatalkan</span>
+            </span>
+          </header>
+          <div class="rounded-md bg-light-surface-container-low p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Berat Timbang Petugas</span>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">0,0 kg</span>
+          </div>
+        </article>
+
+        <!-- Item 5: Selesai -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Jum, 06 Nov 2026 • 08:20 WIB</p>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Kertas, Plastik &amp; Logam</h2>
+            </div>
+            <!-- COMPONENT: badge-success -->
+            <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-success-container text-on-success-container shrink-0">
+              <span data-design-text-token="label-md" class="font-label text-label-md">Selesai</span>
+            </span>
+          </header>
+          <div class="rounded-md bg-light-surface-container-low p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Berat Timbang Petugas</span>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">14,3 kg</span>
+          </div>
+        </article>
+
+      </section>
+
+    </main>
+
+    <!-- Sticky Bottom Navigation (Shell Parity with PelangganHome) -->
+    <nav aria-label="Navigasi Pelanggan" class="sticky bottom-0 z-20 bg-light-surface border-t border-light-outline-variant px-gutter-sm py-gutter-sm grid grid-cols-5 gap-gutter-xs">
+      <a href="../pelanggan_beranda/code.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">home</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">Beranda</span>
+      </a>
+      <a href="../pelanggan_riwayat/code.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md text-light-primary">
+        <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">history</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">Riwayat</span>
+      </a>
+      <a href="../pelanggan_tagihan_layanan/code.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">receipt_long</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">Tagihan</span>
+      </a>
+      <a href="../pelanggan_edukasi_pemilahan/code.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu_book</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">Edukasi</span>
+      </a>
+      <a href="../pelanggan_profil/code.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">Profil</span>
+      </a>
+    </nav>
+
+  </div>
+
+
+  <script src="../assets/daurhijau-app.js" defer></script>
+</body></html>

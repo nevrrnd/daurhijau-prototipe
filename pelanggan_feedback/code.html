@@ -1,0 +1,160 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feedback Layanan — Sistem Pengolahan Sampah &amp; Daur Ulang</title>
+  <meta name="description" content="DaurHijau — Sistem Pengolahan Sampah & Daur Ulang Terpadu untuk Pelanggan dan Pengelola.">
+  <meta name="theme-color" content="#006030">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Feedback Layanan — Sistem Pengolahan Sampah &amp; Daur Ulang">
+  <meta property="og:description" content="DaurHijau — Sistem Pengolahan Sampah & Daur Ulang Terpadu untuk Pelanggan dan Pengelola.">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="../assets/tailwind-config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/daurhijau.css">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-light-surface flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Sticky Contextual Header -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center gap-gutter-md">
+      <a href="../pelanggan_profil/code.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Kembali ke Profil" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change ease-state-change shrink-0">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+      </a>
+      <div>
+        <p data-design-text-token="label-md" class="font-label text-label-md text-light-primary">DaurHijau • Penilaian Pelanggan</p>
+        <h1 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Feedback Layanan</h1>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-gutter-xl">
+
+      <!-- Rating Bintang & Form Masukan -->
+      <section class="flex flex-col gap-gutter-md" aria-labelledby="rating-heading">
+        <!-- COMPONENT: card-elevated -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 id="rating-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Bagaimana Layanan Kami?</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Penjemputan terakhir: Jum, 20 Nov 2026 (12,4 kg)</p>
+          </div>
+
+          <!-- Star Selector -->
+          <div class="flex items-center justify-between gap-gutter-sm" role="radiogroup" aria-label="Beri rating 1 sampai 5 bintang">
+            <button type="button" data-star="1" aria-label="1 bintang" class="p-gutter-xs text-light-primary transition-transform active:scale-90">
+              <span class="material-symbols-outlined text-display-lg-mobile" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+            </button>
+            <button type="button" data-star="2" aria-label="2 bintang" class="p-gutter-xs text-light-primary transition-transform active:scale-90">
+              <span class="material-symbols-outlined text-display-lg-mobile" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+            </button>
+            <button type="button" data-star="3" aria-label="3 bintang" class="p-gutter-xs text-light-primary transition-transform active:scale-90">
+              <span class="material-symbols-outlined text-display-lg-mobile" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+            </button>
+            <button type="button" data-star="4" aria-label="4 bintang" class="p-gutter-xs text-light-primary transition-transform active:scale-90">
+              <span class="material-symbols-outlined text-display-lg-mobile" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+            </button>
+            <button type="button" data-star="5" aria-label="5 bintang" class="p-gutter-xs text-light-primary transition-transform active:scale-90">
+              <span class="material-symbols-outlined text-display-lg-mobile" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+            </button>
+          </div>
+
+          <!-- Quick Tags -->
+          <div class="flex flex-wrap gap-gutter-xs" role="group" aria-label="Kelebihan layanan">
+            <button type="button" data-tag-chip aria-pressed="true" class="rounded-full bg-light-primary text-light-on-primary px-gutter-md py-gutter-xs font-label text-label-md transition-colors duration-state-change">Petugas Ramah</button>
+            <button type="button" data-tag-chip aria-pressed="true" class="rounded-full bg-light-primary text-light-on-primary px-gutter-md py-gutter-xs font-label text-label-md transition-colors duration-state-change">Tepat Waktu</button>
+            <button type="button" data-tag-chip aria-pressed="false" class="rounded-full bg-light-surface-container text-light-on-surface-variant px-gutter-md py-gutter-xs font-label text-label-md transition-colors duration-state-change">Timbangan Akurat</button>
+            <button type="button" data-tag-chip aria-pressed="false" class="rounded-full bg-light-surface-container text-light-on-surface-variant px-gutter-md py-gutter-xs font-label text-label-md transition-colors duration-state-change">Aplikasi Mudah</button>
+          </div>
+
+          <!-- Masukan Textarea -->
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Saran &amp; Masukan</span>
+            <textarea id="feedback-text" name="feedback" rows="3" placeholder="Tulis pengalaman atau saran Anda untuk layanan kami..." class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none"></textarea>
+          </label>
+
+          <!-- COMPONENT: button-primary -->
+          <button id="submit-feedback-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-md bg-light-primary text-light-on-primary font-label hover:bg-light-primary-container active:scale-95 transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Kirim Masukan</span>
+          </button>
+        </article>
+      </section>
+
+      <!-- Riwayat Masukan -->
+      <section class="flex flex-col gap-gutter-md" aria-labelledby="riwayat-feedback-heading">
+        <h2 id="riwayat-feedback-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Masukan Terkirim</h2>
+
+        <div id="feedback-list" class="flex flex-col gap-gutter-sm">
+          <article class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary tabular-nums">5 / 5 Bintang</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">13 Nov 2026</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+              Petugas datang tepat jam 08:10 WIB dan langsung menimbang sampah di depan rumah dengan rapi.
+            </p>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+  </div>
+
+  <script>
+    (function () {
+      let currentRating = 5;
+      const stars = document.querySelectorAll('[data-star]');
+      stars.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          currentRating = Number(btn.dataset.star);
+          stars.forEach((s) => {
+            const val = Number(s.dataset.star);
+            const icon = s.querySelector('.material-symbols-outlined');
+            if (val <= currentRating) {
+              s.classList.add('text-light-primary');
+              s.classList.remove('text-light-outline-variant');
+              icon.style.fontVariationSettings = "'FILL' 1";
+            } else {
+              s.classList.remove('text-light-primary');
+              s.classList.add('text-light-outline-variant');
+              icon.style.fontVariationSettings = "'FILL' 0";
+            }
+          });
+        });
+      });
+
+      document.querySelectorAll('[data-tag-chip]').forEach((chip) => {
+        chip.addEventListener('click', () => {
+          const pressed = chip.getAttribute('aria-pressed') === 'true';
+          chip.setAttribute('aria-pressed', String(!pressed));
+          chip.classList.toggle('bg-light-primary', !pressed);
+          chip.classList.toggle('text-light-on-primary', !pressed);
+          chip.classList.toggle('bg-light-surface-container', pressed);
+          chip.classList.toggle('text-light-on-surface-variant', pressed);
+        });
+      });
+
+      document.getElementById('submit-feedback-btn').addEventListener('click', () => {
+        const textEl = document.getElementById('feedback-text');
+        const msg = textEl.value.trim() || 'Layanan penjemputan sangat membantu dan ramah.';
+        const list = document.getElementById('feedback-list');
+        const item = document.createElement('article');
+        item.className = 'rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-xs';
+        item.innerHTML = `
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary tabular-nums">${currentRating} / 5 Bintang</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Baru saja</span>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty"></p>
+        `;
+        item.querySelector('p').textContent = msg;
+        list.prepend(item);
+        textEl.value = '';
+      });
+    })();
+  </script>
+
+
+  <script src="../assets/daurhijau-app.js" defer></script>
+</body></html>

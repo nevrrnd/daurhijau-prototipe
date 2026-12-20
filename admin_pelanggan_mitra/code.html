@@ -1,0 +1,130 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Pelanggan &amp; Mitra — Sistem Pengolahan Sampah &amp; Daur Ulang</title>
+  <meta name="description" content="DaurHijau — Sistem Pengolahan Sampah & Daur Ulang Terpadu untuk Pelanggan dan Pengelola.">
+  <meta name="theme-color" content="#006030">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Data Pelanggan &amp; Mitra — Sistem Pengolahan Sampah &amp; Daur Ulang">
+  <meta property="og:description" content="DaurHijau — Sistem Pengolahan Sampah & Daur Ulang Terpadu untuk Pelanggan dan Pengelola.">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="../assets/tailwind-config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/daurhijau.css">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-light-surface flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Sticky Contextual Header -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center gap-gutter-md">
+      <a href="../admin_laporan/code.html" aria-label="Kembali ke Menu Admin" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container shrink-0">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+      </a>
+      <div>
+        <p data-design-text-token="label-md" class="font-label text-label-md text-light-primary">DaurHijau • Admin Pengelola</p>
+        <h1 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Pelanggan &amp; Mitra</h1>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Tabs: Mitra vs Pelanggan -->
+      <div role="tablist" aria-label="Kategori data" class="grid grid-cols-2 p-gutter-xs rounded-md bg-light-surface-container border border-light-outline-variant gap-gutter-xs">
+        <button type="button" role="tab" aria-selected="true" class="py-gutter-sm px-gutter-md rounded-sm bg-light-surface-container-lowest text-light-primary shadow-sm">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Mitra (12)</span>
+        </button>
+        <button type="button" role="tab" aria-selected="false" class="py-gutter-sm px-gutter-md rounded-sm text-light-on-surface-variant hover:text-light-on-surface">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Pelanggan (148)</span>
+        </button>
+      </div>
+
+      <!-- List Mitra (Bank Sampah, Pengepul, Industri Daur Ulang, Pemerintah/Lembaga) -->
+      <section class="flex flex-col gap-gutter-sm" aria-label="Daftar mitra daur ulang">
+        <article class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Bank Sampah Melati</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Pasar Minggu, Jakarta Selatan</p>
+            </div>
+            <span class="px-gutter-md py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-md shrink-0">Bank Sampah</span>
+          </header>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Kontrak aktif • 320 kg/bulan</p>
+        </article>
+
+        <article class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">PT Polimer Nusantara</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Kawasan Industri Jababeka</p>
+            </div>
+            <span class="px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md shrink-0">Industri Daur Ulang</span>
+          </header>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Pembeli Plastik PET &amp; HDPE</p>
+        </article>
+
+        <article class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">CV Karya Logam Jaya</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Bekasi Barat</p>
+            </div>
+            <span class="px-gutter-md py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-label text-label-md shrink-0">Pengepul</span>
+          </header>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Pembeli Kaleng, Besi &amp; Kaca</p>
+        </article>
+
+        <article class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Dinas Lingkungan Hidup</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">DKI Jakarta</p>
+            </div>
+            <span class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface font-label text-label-md shrink-0">Pemerintah</span>
+          </header>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Pelaporan pengurangan timbulan TPA</p>
+        </article>
+      </section>
+
+      <!-- List Pelanggan (Tab 2) -->
+      <section id="daftar-pelanggan-section" class="hidden flex flex-col gap-gutter-sm" aria-label="Daftar pelanggan aktif">
+        <article class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div>
+              <h2 class="font-title text-title-md text-light-on-surface">Sari Wulandari</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Jl. Kemang Timur No. 28, Jakarta Selatan</p>
+            </div>
+            <span class="px-gutter-md py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-md shrink-0">Rumah Tangga</span>
+          </header>
+          <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums">42,5 kg bulan ini • Aktif</p>
+        </article>
+        <article class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div>
+              <h2 class="font-title text-title-md text-light-on-surface">SDN 03 Menteng</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Menteng, Jakarta Pusat</p>
+            </div>
+            <span class="px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md shrink-0">Sekolah</span>
+          </header>
+          <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Rutin Mingguan • 24,5 kg terakhir</p>
+        </article>
+        <article class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div>
+              <h2 class="font-title text-title-md text-light-on-surface">Kafe Nusantara</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Jl. Senopati No. 12, Jakarta Selatan</p>
+            </div>
+            <span class="px-gutter-md py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-label text-label-md shrink-0">Pelaku Usaha</span>
+          </header>
+          <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Estimasi ~18,0 kg/minggu</p>
+        </article>
+      </section>
+    </main>
+
+  </div>
+
+
+  <script src="../assets/daurhijau-app.js" defer></script>
+</body></html>
